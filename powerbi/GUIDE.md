@@ -26,9 +26,9 @@ Marquez `dim_date` comme table de dates (colonne `date`). Triez la colonne `mois
 - **Affichage > Thèmes > Rechercher des thèmes** : choisissez `theme.json`.
 
 ## 4. Page 1 : vue d'ensemble (`maquette_page1.png`)
-- Quatre cartes : `CA`, `Marge`, `Taux de marge`, `Commandes`.
+- Quatre cartes : `CA`, `Marge totale`, `Taux de marge`, `Commandes`.
 - Courbe : `dim_date[annee_mois]`, `CA`, légende `canal`.
-- Barres empilées à 100 % : une pour `CA`, une pour `Marge`, légende `canal`.
+- Barres empilées à 100 % : une pour `CA`, une pour `Marge totale`, légende `canal`.
 - Barres : `dim_produit[categorie]` et `Taux de marge revendeurs`.
 - Segments : `annee`, `pays`, `categorie`.
 
@@ -36,8 +36,8 @@ Marquez `dim_date` comme table de dates (colonne `date`). Triez la colonne `mois
 - Filtre de page : `canal` = Revendeurs.
 - Cartes : `CA revendeurs`, `Marge revendeurs`, `Taux de marge revendeurs`, `Ecart de remise`.
 - Barres groupées : `dim_promotion[promotion]`, avec `Taux affiche` et `Remise reelle`. Excluez « Aucune remise ».
-- Barres : `Situation` et `Marge`.
-- Barres : `modele` et `Marge`, avec un filtre N premiers sur les 6 valeurs les plus basses.
+- Barres : `Situation` et `Marge totale`.
+- Barres : `modele` et `Marge totale`, avec un filtre N premiers sur les 6 valeurs les plus basses.
 
 ## 6. Vérifier
 Sans filtre, vous devez lire : CA 109 809 274, marge 12 551 366, taux 11,4 %, 31 455 commandes, écart de remise 1 115 458.

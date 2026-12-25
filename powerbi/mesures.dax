@@ -5,9 +5,10 @@ CA = SUM ( fait_ventes[chiffre_affaires] )
 
 Cout = SUM ( fait_ventes[cout_total] )
 
-Marge = [CA] - [Cout]
+// « Marge » seul est refusé : la table contient déjà une colonne « marge ».
+Marge totale = [CA] - [Cout]
 
-Taux de marge = DIVIDE ( [Marge], [CA] )
+Taux de marge = DIVIDE ( [Marge totale], [CA] )
 
 Commandes = DISTINCTCOUNT ( fait_ventes[num_commande] )
 
@@ -15,13 +16,13 @@ Panier moyen = DIVIDE ( [CA], [Commandes] )
 
 CA revendeurs = CALCULATE ( [CA], fait_ventes[canal] = "Revendeurs" )
 
-Marge revendeurs = CALCULATE ( [Marge], fait_ventes[canal] = "Revendeurs" )
+Marge revendeurs = CALCULATE ( [Marge totale], fait_ventes[canal] = "Revendeurs" )
 
 Taux de marge revendeurs = DIVIDE ( [Marge revendeurs], [CA revendeurs] )
 
 Part du CA = DIVIDE ( [CA], CALCULATE ( [CA], REMOVEFILTERS ( fait_ventes[canal] ) ) )
 
-Part de la marge = DIVIDE ( [Marge], CALCULATE ( [Marge], REMOVEFILTERS ( fait_ventes[canal] ) ) )
+Part de la marge = DIVIDE ( [Marge totale], CALCULATE ( [Marge totale], REMOVEFILTERS ( fait_ventes[canal] ) ) )
 
 CA annee precedente = CALCULATE ( [CA], SAMEPERIODLASTYEAR ( dim_date[date] ) )
 
