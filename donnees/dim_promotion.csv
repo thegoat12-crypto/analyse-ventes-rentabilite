@@ -1,0 +1,17 @@
+id_promotion,promotion,type_promotion,taux_affiche
+1,Aucune remise,Aucune remise,0.0
+2,Remise sur quantité (de 11 à 14),Remise sur quantité,0.02
+3,Remise sur quantité (de 15 à 24),Remise sur quantité,0.05
+4,Remise sur quantité (de 25 à 40),Remise sur quantité,0.1
+5,Remise sur quantité (de 41 à 60),Remise sur quantité,0.1499999999999999
+6,Remise sur quantité (au-delà de 60),Remise sur quantité,0.2
+7,Liquidation VTT 100,Ce produit n'est plus commercialisé,0.3499999999999999
+8,Remise sur les casques sport - 2002,Remise saisonnière,0.1
+9,Déstockage Vélo de route 650,Déstockage,0.2999999999999999
+10,Vente de pneus de VTT,Déstockage,0.5
+11,Remise sur les casques sport - 2003,Remise saisonnière,0.1499999999999999
+12,Vente de cadres de vélo de route LL,Déstockage,0.3499999999999999
+13,Promotion “Touring-3000”,Nouveau produit,0.1499999999999999
+14,Promotion “Touring-1000”,Nouveau produit,0.2
+15,Pédales à moitié prix,Remise saisonnière,0.5
+16,Liquidation VTT 500 argent,Ce produit n'est plus commercialisé,0.4

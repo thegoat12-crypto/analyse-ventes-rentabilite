@@ -1,0 +1,65 @@
+// À créer une par une dans la table fait_ventes (Accueil > Nouvelle mesure).
+// Si Power BI utilise les séparateurs français, remplacer les virgules par des points-virgules.
+
+CA = SUM ( fait_ventes[chiffre_affaires] )
+
+Cout = SUM ( fait_ventes[cout_total] )
+
+Marge = [CA] - [Cout]
+
+Taux de marge = DIVIDE ( [Marge], [CA] )
+
+Commandes = DISTINCTCOUNT ( fait_ventes[num_commande] )
+
+Panier moyen = DIVIDE ( [CA], [Commandes] )
+
+CA revendeurs = CALCULATE ( [CA], fait_ventes[canal] = "Revendeurs" )
+
+Marge revendeurs = CALCULATE ( [Marge], fait_ventes[canal] = "Revendeurs" )
+
+Taux de marge revendeurs = DIVIDE ( [Marge revendeurs], [CA revendeurs] )
+
+Part du CA = DIVIDE ( [CA], CALCULATE ( [CA], REMOVEFILTERS ( fait_ventes[canal] ) ) )
+
+Part de la marge = DIVIDE ( [Marge], CALCULATE ( [Marge], REMOVEFILTERS ( fait_ventes[canal] ) ) )
+
+CA annee precedente = CALCULATE ( [CA], SAMEPERIODLASTYEAR ( dim_date[date] ) )
+
+Croissance CA = DIVIDE ( [CA] - [CA annee precedente], [CA annee precedente] )
+
+// CA des ventes avec promotion si elles avaient été facturées au tarif revendeur complet
+CA promo plein tarif =
+CALCULATE (
+    SUMX ( fait_ventes, fait_ventes[quantite] * RELATED ( dim_produit[prix_revendeur] ) ),
+    fait_ventes[canal] = "Revendeurs",
+    fait_ventes[id_promotion] <> 1
+)
+
+CA promo =
+CALCULATE ( [CA], fait_ventes[canal] = "Revendeurs", fait_ventes[id_promotion] <> 1 )
+
+Remise reelle = 1 - DIVIDE ( [CA promo], [CA promo plein tarif] )
+
+Taux affiche = AVERAGE ( dim_promotion[taux_affiche] )
+
+// CA attendu avec le taux affiché, moins CA enregistré
+Ecart de remise =
+CALCULATE (
+    SUMX (
+        fait_ventes,
+        fait_ventes[quantite] * RELATED ( dim_produit[prix_revendeur] ) * ( 1 - RELATED ( dim_promotion[taux_affiche] ) )
+            - fait_ventes[chiffre_affaires]
+    ),
+    fait_ventes[canal] = "Revendeurs",
+    fait_ventes[id_promotion] <> 1
+)
+
+// ----- Colonne calculée dans fait_ventes (Outils de table > Nouvelle colonne) -----
+Situation =
+SWITCH (
+    TRUE (),
+    fait_ventes[canal] = "En ligne", "En ligne",
+    fait_ventes[id_promotion] <> 1, "Avec remise ou promotion",
+    RELATED ( dim_produit[prix_revendeur] ) < RELATED ( dim_produit[cout_standard] ), "Sans remise, tarif sous le coût",
+    "Sans remise, tarif au-dessus du coût"
+)

@@ -1,0 +1,351 @@
+id_produit,ref_produit,produit,produit_en,modele,sous_categorie,categorie,prix_catalogue,prix_revendeur,cout_standard
+212,HL-U509-R,"Casque sport 100, rouge","Sport-100 Helmet, Red",Sport-100,Casque,Accessoires,33.6442,20.1865,12.0278
+213,HL-U509-R,"Casque sport 100, rouge","Sport-100 Helmet, Red",Sport-100,Casque,Accessoires,33.6442,20.1865,13.8782
+214,HL-U509-R,"Casque sport 100, rouge","Sport-100 Helmet, Red",Sport-100,Casque,Accessoires,34.99,20.994,13.0863
+215,HL-U509,"Casque sport 100, noir","Sport-100 Helmet, Black",Sport-100,Casque,Accessoires,33.6442,20.1865,12.0278
+216,HL-U509,"Casque sport 100, noir","Sport-100 Helmet, Black",Sport-100,Casque,Accessoires,33.6442,20.1865,13.8782
+217,HL-U509,"Casque sport 100, noir","Sport-100 Helmet, Black",Sport-100,Casque,Accessoires,34.99,20.994,13.0863
+218,SO-B909-M,"Chaussettes de VTT, taille M","Mountain Bike Socks, M",Mountain Bike Socks,Chaussettes,Vêtements,9.5,5.7,3.3963
+219,SO-B909-L,"Chaussettes de VTT, taille L","Mountain Bike Socks, L",Mountain Bike Socks,Chaussettes,Vêtements,9.5,5.7,3.3963
+220,HL-U509-B,"Casque sport 100, bleu","Sport-100 Helmet, Blue",Sport-100,Casque,Accessoires,33.6442,20.1865,12.0278
+221,HL-U509-B,"Casque sport 100, bleu","Sport-100 Helmet, Blue",Sport-100,Casque,Accessoires,33.6442,20.1865,13.8782
+222,HL-U509-B,"Casque sport 100, bleu","Sport-100 Helmet, Blue",Sport-100,Casque,Accessoires,34.99,20.994,13.0863
+223,CA-1098,AWC Logo Cap,AWC Logo Cap,Cycling Cap,Casquette,Vêtements,8.6442,5.1865,5.7052
+224,CA-1098,AWC Logo Cap,AWC Logo Cap,Cycling Cap,Casquette,Vêtements,8.6442,5.1865,5.2297
+225,CA-1098,AWC Logo Cap,AWC Logo Cap,Cycling Cap,Casquette,Vêtements,8.99,5.394,6.9223
+228,LJ-0192-S,"Maillot manches longues avec logo, taille S","Long-Sleeve Logo Jersey, S",Long-Sleeve Logo Jersey,Maillot,Vêtements,49.99,29.994,38.4923
+229,LJ-0192-M,"Maillot manches longues avec logo, taille M","Long-Sleeve Logo Jersey, M",Long-Sleeve Logo Jersey,Maillot,Vêtements,48.0673,28.8404,31.7244
+230,LJ-0192-M,"Maillot manches longues avec logo, taille M","Long-Sleeve Logo Jersey, M",Long-Sleeve Logo Jersey,Maillot,Vêtements,48.0673,28.8404,29.0807
+231,LJ-0192-M,"Maillot manches longues avec logo, taille M","Long-Sleeve Logo Jersey, M",Long-Sleeve Logo Jersey,Maillot,Vêtements,49.99,29.994,38.4923
+232,LJ-0192-L,"Maillot manches longues avec logo, taille L","Long-Sleeve Logo Jersey, L",Long-Sleeve Logo Jersey,Maillot,Vêtements,48.0673,28.8404,31.7244
+233,LJ-0192-L,"Maillot manches longues avec logo, taille L","Long-Sleeve Logo Jersey, L",Long-Sleeve Logo Jersey,Maillot,Vêtements,48.0673,28.8404,29.0807
+234,LJ-0192-L,"Maillot manches longues avec logo, taille L","Long-Sleeve Logo Jersey, L",Long-Sleeve Logo Jersey,Maillot,Vêtements,49.99,29.994,38.4923
+235,LJ-0192-X,"Maillot manches longues avec logo, taille XL","Long-Sleeve Logo Jersey, XL",Long-Sleeve Logo Jersey,Maillot,Vêtements,48.0673,28.8404,31.7244
+236,LJ-0192-X,"Maillot manches longues avec logo, taille XL","Long-Sleeve Logo Jersey, XL",Long-Sleeve Logo Jersey,Maillot,Vêtements,48.0673,28.8404,29.0807
+237,LJ-0192-X,"Maillot manches longues avec logo, taille XL","Long-Sleeve Logo Jersey, XL",Long-Sleeve Logo Jersey,Maillot,Vêtements,49.99,29.994,38.4923
+238,FR-R92R-62,"Cadre de vélo de route HL - rouge, 62","HL Road Frame - Red, 62",HL Road Frame,Cadre de vélo de route,Composants,1263.4598,758.0759,747.9682
+239,FR-R92R-62,"Cadre de vélo de route HL - rouge, 62","HL Road Frame - Red, 62",HL Road Frame,Cadre de vélo de route,Composants,1301.3636,780.8182,722.2568
+240,FR-R92R-62,"Cadre de vélo de route HL - rouge, 62","HL Road Frame - Red, 62",HL Road Frame,Cadre de vélo de route,Composants,1431.5,858.9,868.6342
+241,FR-R92R-44,"Cadre de vélo de route HL - rouge, 44","HL Road Frame - Red, 44",HL Road Frame,Cadre de vélo de route,Composants,1263.4598,758.0759,747.9682
+242,FR-R92R-44,"Cadre de vélo de route HL - rouge, 44","HL Road Frame - Red, 44",HL Road Frame,Cadre de vélo de route,Composants,1301.3636,780.8182,722.2568
+243,FR-R92R-44,"Cadre de vélo de route HL - rouge, 44","HL Road Frame - Red, 44",HL Road Frame,Cadre de vélo de route,Composants,1431.5,858.9,868.6342
+245,FR-R92R-48,"Cadre de vélo de route HL - rouge, 48","HL Road Frame - Red, 48",HL Road Frame,Cadre de vélo de route,Composants,1301.3636,780.8182,722.2568
+246,FR-R92R-48,"Cadre de vélo de route HL - rouge, 48","HL Road Frame - Red, 48",HL Road Frame,Cadre de vélo de route,Composants,1431.5,858.9,868.6342
+253,FR-R38B-58,"Cadre de vélo de route LL - noir, 58","LL Road Frame - Black, 58",LL Road Frame,Cadre de vélo de route,Composants,297.6346,178.5808,176.1997
+254,FR-R38B-58,"Cadre de vélo de route LL - noir, 58","LL Road Frame - Black, 58",LL Road Frame,Cadre de vélo de route,Composants,306.5636,183.9382,170.1428
+255,FR-R38B-58,"Cadre de vélo de route LL - noir, 58","LL Road Frame - Black, 58",LL Road Frame,Cadre de vélo de route,Composants,337.22,202.332,204.6251
+256,FR-R38B-60,"Cadre de vélo de route LL - noir, 60","LL Road Frame - Black, 60",LL Road Frame,Cadre de vélo de route,Composants,297.6346,178.5808,176.1997
+257,FR-R38B-60,"Cadre de vélo de route LL - noir, 60","LL Road Frame - Black, 60",LL Road Frame,Cadre de vélo de route,Composants,306.5636,183.9382,170.1428
+258,FR-R38B-60,"Cadre de vélo de route LL - noir, 60","LL Road Frame - Black, 60",LL Road Frame,Cadre de vélo de route,Composants,337.22,202.332,204.6251
+262,FR-R38R-44,"Cadre de vélo de route LL - rouge, 44","LL Road Frame - Red, 44",LL Road Frame,Cadre de vélo de route,Composants,306.5636,183.9382,181.4857
+263,FR-R38R-44,"Cadre de vélo de route LL - rouge, 44","LL Road Frame - Red, 44",LL Road Frame,Cadre de vélo de route,Composants,337.22,202.332,187.1571
+264,FR-R38R-48,"Cadre de vélo de route LL - rouge, 48","LL Road Frame - Red, 48",LL Road Frame,Cadre de vélo de route,Composants,306.5636,183.9382,181.4857
+265,FR-R38R-48,"Cadre de vélo de route LL - rouge, 48","LL Road Frame - Red, 48",LL Road Frame,Cadre de vélo de route,Composants,337.22,202.332,187.1571
+266,FR-R38R-52,"Cadre de vélo de route LL - rouge, 52","LL Road Frame - Red, 52",LL Road Frame,Cadre de vélo de route,Composants,306.5636,183.9382,181.4857
+267,FR-R38R-52,"Cadre de vélo de route LL - rouge, 52","LL Road Frame - Red, 52",LL Road Frame,Cadre de vélo de route,Composants,337.22,202.332,187.1571
+270,FR-R38R-60,"Cadre de vélo de route LL - rouge, 60","LL Road Frame - Red, 60",LL Road Frame,Cadre de vélo de route,Composants,306.5636,183.9382,181.4857
+271,FR-R38R-60,"Cadre de vélo de route LL - rouge, 60","LL Road Frame - Red, 60",LL Road Frame,Cadre de vélo de route,Composants,337.22,202.332,187.1571
+272,FR-R38R-62,"Cadre de vélo de route LL - rouge, 62","LL Road Frame - Red, 62",LL Road Frame,Cadre de vélo de route,Composants,306.5636,183.9382,181.4857
+273,FR-R38R-62,"Cadre de vélo de route LL - rouge, 62","LL Road Frame - Red, 62",LL Road Frame,Cadre de vélo de route,Composants,337.22,202.332,187.1571
+275,FR-R72R-48,"Cadre de vélo de route ML - rouge, 48","ML Road Frame - Red, 48",ML Road Frame,Cadre de vélo de route,Composants,594.83,356.898,352.1394
+276,FR-R72R-52,"Cadre de vélo de route ML - rouge, 52","ML Road Frame - Red, 52",ML Road Frame,Cadre de vélo de route,Composants,594.83,356.898,352.1394
+279,FR-R38B-44,"Cadre de vélo de route LL - noir, 44","LL Road Frame - Black, 44",LL Road Frame,Cadre de vélo de route,Composants,297.6346,178.5808,176.1997
+280,FR-R38B-44,"Cadre de vélo de route LL - noir, 44","LL Road Frame - Black, 44",LL Road Frame,Cadre de vélo de route,Composants,306.5636,183.9382,170.1428
+281,FR-R38B-44,"Cadre de vélo de route LL - noir, 44","LL Road Frame - Black, 44",LL Road Frame,Cadre de vélo de route,Composants,337.22,202.332,204.6251
+285,FR-R38B-52,"Cadre de vélo de route LL - noir, 52","LL Road Frame - Black, 52",LL Road Frame,Cadre de vélo de route,Composants,297.6346,178.5808,176.1997
+286,FR-R38B-52,"Cadre de vélo de route LL - noir, 52","LL Road Frame - Black, 52",LL Road Frame,Cadre de vélo de route,Composants,306.5636,183.9382,170.1428
+287,FR-R38B-52,"Cadre de vélo de route LL - noir, 52","LL Road Frame - Black, 52",LL Road Frame,Cadre de vélo de route,Composants,337.22,202.332,204.6251
+288,FR-M94S-42,"HL Mountain Frame - Silver, 42","HL Mountain Frame - Silver, 42",HL Mountain Frame,Cadre de VTT,Composants,1204.3248,722.5949,623.8403
+289,FR-M94S-42,"HL Mountain Frame - Silver, 42","HL Mountain Frame - Silver, 42",HL Mountain Frame,Cadre de VTT,Composants,1240.4545,744.2727,660.9142
+290,FR-M94S-42,"HL Mountain Frame - Silver, 42","HL Mountain Frame - Silver, 42",HL Mountain Frame,Cadre de VTT,Composants,1364.5,818.7,747.2002
+292,FR-M94S-52,"HL Mountain Frame - Silver, 48","HL Mountain Frame - Silver, 48",HL Mountain Frame,Cadre de VTT,Composants,1364.5,818.7,706.811
+293,FR-M94S-46,"HL Mountain Frame - Silver, 46","HL Mountain Frame - Silver, 46",HL Mountain Frame,Cadre de VTT,Composants,1204.3248,722.5949,623.8403
+294,FR-M94S-46,"HL Mountain Frame - Silver, 46","HL Mountain Frame - Silver, 46",HL Mountain Frame,Cadre de VTT,Composants,1240.4545,744.2727,660.9142
+295,FR-M94S-46,"HL Mountain Frame - Silver, 46","HL Mountain Frame - Silver, 46",HL Mountain Frame,Cadre de VTT,Composants,1364.5,818.7,747.2002
+296,FR-M94B-42,"HL Mountain Frame - Black, 42","HL Mountain Frame - Black, 42",HL Mountain Frame,Cadre de VTT,Composants,1191.1739,714.7043,617.0281
+297,FR-M94B-42,"HL Mountain Frame - Black, 42","HL Mountain Frame - Black, 42",HL Mountain Frame,Cadre de VTT,Composants,1226.9091,736.1455,653.6971
+298,FR-M94B-42,"HL Mountain Frame - Black, 42","HL Mountain Frame - Black, 42",HL Mountain Frame,Cadre de VTT,Composants,1349.6,809.76,739.041
+299,FR-M94B-44,"HL Mountain Frame - Black, 44","HL Mountain Frame - Black, 44",HL Mountain Frame,Cadre de VTT,Composants,1349.6,809.76,699.0928
+300,FR-M94B-48,"HL Mountain Frame - Black, 48","HL Mountain Frame - Black, 48",HL Mountain Frame,Cadre de VTT,Composants,1349.6,809.76,699.0928
+304,FR-M94B-38,"HL Mountain Frame - Black, 38","HL Mountain Frame - Black, 38",HL Mountain Frame,Cadre de VTT,Composants,1191.1739,714.7043,617.0281
+305,FR-M94B-38,"HL Mountain Frame - Black, 38","HL Mountain Frame - Black, 38",HL Mountain Frame,Cadre de VTT,Composants,1226.9091,736.1455,653.6971
+306,FR-M94B-38,"HL Mountain Frame - Black, 38","HL Mountain Frame - Black, 38",HL Mountain Frame,Cadre de VTT,Composants,1349.6,809.76,739.041
+307,FR-M94S-38,"HL Mountain Frame - Silver, 38","HL Mountain Frame - Silver, 38",HL Mountain Frame,Cadre de VTT,Composants,1204.3248,722.5949,623.8403
+308,FR-M94S-38,"HL Mountain Frame - Silver, 38","HL Mountain Frame - Silver, 38",HL Mountain Frame,Cadre de VTT,Composants,1240.4545,744.2727,660.9142
+309,FR-M94S-38,"HL Mountain Frame - Silver, 38","HL Mountain Frame - Silver, 38",HL Mountain Frame,Cadre de VTT,Composants,1364.5,818.7,747.2002
+310,BK-R93R-62,"Vélo de route 150 rouge, 62","Road-150 Red, 62",Road-150,Vélo de route,Vélos,3578.27,2146.962,2171.2942
+311,BK-R93R-44,"Vélo de route 150 rouge, 44","Road-150 Red, 44",Road-150,Vélo de route,Vélos,3578.27,2146.962,2171.2942
+312,BK-R93R-48,"Vélo de route 150 rouge, 48","Road-150 Red, 48",Road-150,Vélo de route,Vélos,3578.27,2146.962,2171.2942
+313,BK-R93R-52,"Vélo de route 150 rouge, 52","Road-150 Red, 52",Road-150,Vélo de route,Vélos,3578.27,2146.962,2171.2942
+314,BK-R93R-56,"Vélo de route 150 rouge, 56","Road-150 Red, 56",Road-150,Vélo de route,Vélos,3578.27,2146.962,2171.2942
+315,BK-R68R-58,"Vélo de route 450 rouge, 58","Road-450 Red, 58",Road-450,Vélo de route,Vélos,1457.99,874.794,884.7083
+316,BK-R68R-60,"Vélo de route 450 rouge, 60","Road-450 Red, 60",Road-450,Vélo de route,Vélos,1457.99,874.794,884.7083
+317,BK-R68R-44,"Vélo de route 450 rouge, 44","Road-450 Red, 44",Road-450,Vélo de route,Vélos,1457.99,874.794,884.7083
+318,BK-R68R-48,"Vélo de route 450 rouge, 48","Road-450 Red, 48",Road-450,Vélo de route,Vélos,1457.99,874.794,884.7083
+319,BK-R68R-52,"Vélo de route 450 rouge, 52","Road-450 Red, 52",Road-450,Vélo de route,Vélos,1457.99,874.794,884.7083
+320,BK-R50R-58,"Vélo de route 650 rouge, 58","Road-650 Red, 58",Road-650,Vélo de route,Vélos,699.0982,419.4589,413.1463
+321,BK-R50R-58,"Vélo de route 650 rouge, 58","Road-650 Red, 58",Road-650,Vélo de route,Vélos,782.99,469.794,486.7066
+322,BK-R50R-60,"Vélo de route 650 rouge, 60","Road-650 Red, 60",Road-650,Vélo de route,Vélos,699.0982,419.4589,413.1463
+323,BK-R50R-60,"Vélo de route 650 rouge, 60","Road-650 Red, 60",Road-650,Vélo de route,Vélos,782.99,469.794,486.7066
+324,BK-R50R-62,"Vélo de route 650 rouge, 62","Road-650 Red, 62",Road-650,Vélo de route,Vélos,699.0982,419.4589,413.1463
+325,BK-R50R-62,"Vélo de route 650 rouge, 62","Road-650 Red, 62",Road-650,Vélo de route,Vélos,782.99,469.794,486.7066
+326,BK-R50R-44,"Vélo de route 650 rouge, 44","Road-650 Red, 44",Road-650,Vélo de route,Vélos,699.0982,419.4589,413.1463
+327,BK-R50R-44,"Vélo de route 650 rouge, 44","Road-650 Red, 44",Road-650,Vélo de route,Vélos,782.99,469.794,486.7066
+328,BK-R50R-48,"Vélo de route 650 rouge, 48","Road-650 Red, 48",Road-650,Vélo de route,Vélos,699.0982,419.4589,413.1463
+329,BK-R50R-48,"Vélo de route 650 rouge, 48","Road-650 Red, 48",Road-650,Vélo de route,Vélos,782.99,469.794,486.7066
+330,BK-R50R-52,"Vélo de route 650 rouge, 52","Road-650 Red, 52",Road-650,Vélo de route,Vélos,699.0982,419.4589,413.1463
+331,BK-R50R-52,"Vélo de route 650 rouge, 52","Road-650 Red, 52",Road-650,Vélo de route,Vélos,782.99,469.794,486.7066
+332,BK-R50B-58,"Vélo de route 650 noir, 58","Road-650 Black, 58",Road-650,Vélo de route,Vélos,699.0982,419.4589,413.1463
+333,BK-R50B-58,"Vélo de route 650 noir, 58","Road-650 Black, 58",Road-650,Vélo de route,Vélos,782.99,469.794,486.7066
+334,BK-R50B-60,"Vélo de route 650 noir, 60","Road-650 Black, 60",Road-650,Vélo de route,Vélos,699.0982,419.4589,413.1463
+335,BK-R50B-60,"Vélo de route 650 noir, 60","Road-650 Black, 60",Road-650,Vélo de route,Vélos,782.99,469.794,486.7066
+336,BK-R50B-62,"Vélo de route 650 noir, 62","Road-650 Black, 62",Road-650,Vélo de route,Vélos,699.0982,419.4589,413.1463
+337,BK-R50B-62,"Vélo de route 650 noir, 62","Road-650 Black, 62",Road-650,Vélo de route,Vélos,782.99,469.794,486.7066
+338,BK-R50B-44,"Vélo de route 650 noir, 44","Road-650 Black, 44",Road-650,Vélo de route,Vélos,699.0982,419.4589,413.1463
+339,BK-R50B-44,"Vélo de route 650 noir, 44","Road-650 Black, 44",Road-650,Vélo de route,Vélos,782.99,469.794,486.7066
+340,BK-R50B-48,"Vélo de route 650 noir, 48","Road-650 Black, 48",Road-650,Vélo de route,Vélos,699.0982,419.4589,413.1463
+341,BK-R50B-48,"Vélo de route 650 noir, 48","Road-650 Black, 48",Road-650,Vélo de route,Vélos,782.99,469.794,486.7066
+342,BK-R50B-52,"Vélo de route 650 noir, 52","Road-650 Black, 52",Road-650,Vélo de route,Vélos,699.0982,419.4589,413.1463
+343,BK-R50B-52,"Vélo de route 650 noir, 52","Road-650 Black, 52",Road-650,Vélo de route,Vélos,782.99,469.794,486.7066
+344,BK-M82S-38,"VTT 100 argent, 38","Mountain-100 Silver, 38",Mountain-100,VTT,Vélos,3399.99,2039.994,1912.1544
+345,BK-M82S-42,"VTT 100 argent, 42","Mountain-100 Silver, 42",Mountain-100,VTT,Vélos,3399.99,2039.994,1912.1544
+346,BK-M82S-44,"VTT 100 argent, 44","Mountain-100 Silver, 44",Mountain-100,VTT,Vélos,3399.99,2039.994,1912.1544
+347,BK-M82S-48,"VTT 100 argent, 48","Mountain-100 Silver, 48",Mountain-100,VTT,Vélos,3399.99,2039.994,1912.1544
+348,BK-M82B-38,"VTT 100 noir, 38","Mountain-100 Black, 38",Mountain-100,VTT,Vélos,3374.99,2024.994,1898.0944
+349,BK-M82B-42,"VTT 100 noir, 42","Mountain-100 Black, 42",Mountain-100,VTT,Vélos,3374.99,2024.994,1898.0944
+350,BK-M82B-44,"VTT 100 noir, 44","Mountain-100 Black, 44",Mountain-100,VTT,Vélos,3374.99,2024.994,1898.0944
+351,BK-M82B-48,"VTT 100 noir, 48","Mountain-100 Black, 48",Mountain-100,VTT,Vélos,3374.99,2024.994,1898.0944
+352,BK-M68S-38,"VTT 200 argent, 38","Mountain-200 Silver, 38",Mountain-200,VTT,Vélos,2071.4196,1242.8518,1117.8559
+353,BK-M68S-38,"VTT 200 argent, 38","Mountain-200 Silver, 38",Mountain-200,VTT,Vélos,2319.99,1391.994,1265.6195
+354,BK-M68S-42,"VTT 200 argent, 42","Mountain-200 Silver, 42",Mountain-200,VTT,Vélos,2071.4196,1242.8518,1117.8559
+355,BK-M68S-42,"VTT 200 argent, 42","Mountain-200 Silver, 42",Mountain-200,VTT,Vélos,2319.99,1391.994,1265.6195
+356,BK-M68S-46,"VTT 200 argent, 46","Mountain-200 Silver, 46",Mountain-200,VTT,Vélos,2071.4196,1242.8518,1117.8559
+357,BK-M68S-46,"VTT 200 argent, 46","Mountain-200 Silver, 46",Mountain-200,VTT,Vélos,2319.99,1391.994,1265.6195
+358,BK-M68B-38,"VTT 200 noir, 38","Mountain-200 Black, 38",Mountain-200,VTT,Vélos,2049.0982,1229.4589,1105.81
+359,BK-M68B-38,"VTT 200 noir, 38","Mountain-200 Black, 38",Mountain-200,VTT,Vélos,2294.99,1376.994,1251.9813
+360,BK-M68B-42,"VTT 200 noir, 42","Mountain-200 Black, 42",Mountain-200,VTT,Vélos,2049.0982,1229.4589,1105.81
+361,BK-M68B-42,"VTT 200 noir, 42","Mountain-200 Black, 42",Mountain-200,VTT,Vélos,2294.99,1376.994,1251.9813
+362,BK-M68B-46,"VTT 200 noir, 46","Mountain-200 Black, 46",Mountain-200,VTT,Vélos,2049.0982,1229.4589,1105.81
+363,BK-M68B-46,"VTT 200 noir, 46","Mountain-200 Black, 46",Mountain-200,VTT,Vélos,2294.99,1376.994,1251.9813
+364,BK-M47B-38,"VTT 300 noir, 38","Mountain-300 Black, 38",Mountain-300,VTT,Vélos,1079.99,647.994,598.4354
+365,BK-M47B-40,"VTT 300 noir, 40","Mountain-300 Black, 40",Mountain-300,VTT,Vélos,1079.99,647.994,598.4354
+366,BK-M47B-44,"VTT 300 noir, 44","Mountain-300 Black, 44",Mountain-300,VTT,Vélos,1079.99,647.994,598.4354
+367,BK-M47B-48,"VTT 300 noir, 48","Mountain-300 Black, 48",Mountain-300,VTT,Vélos,1079.99,647.994,598.4354
+368,BK-R89R-44,"Vélo de route 250 rouge, 44","Road-250 Red, 44",Road-250,Vélo de route,Vélos,2443.35,1466.01,1518.7864
+369,BK-R89R-48,"Vélo de route 250 rouge, 48","Road-250 Red, 48",Road-250,Vélo de route,Vélos,2443.35,1466.01,1518.7864
+370,BK-R89R-52,"Vélo de route 250 rouge, 52","Road-250 Red, 52",Road-250,Vélo de route,Vélos,2443.35,1466.01,1518.7864
+371,BK-R89R-58,"Vélo de route 250 rouge, 58","Road-250 Red, 58",Road-250,Vélo de route,Vélos,2181.5625,1308.9375,1320.6838
+372,BK-R89R-58,"Vélo de route 250 rouge, 58","Road-250 Red, 58",Road-250,Vélo de route,Vélos,2443.35,1466.01,1554.9479
+373,BK-R89B-44,"Vélo de route 250 noir, 44","Road-250 Black, 44",Road-250,Vélo de route,Vélos,2181.5625,1308.9375,1320.6838
+374,BK-R89B-44,"Vélo de route 250 noir, 44","Road-250 Black, 44",Road-250,Vélo de route,Vélos,2443.35,1466.01,1554.9479
+375,BK-R89B-48,"Vélo de route 250 noir, 48","Road-250 Black, 48",Road-250,Vélo de route,Vélos,2181.5625,1308.9375,1320.6838
+376,BK-R89B-48,"Vélo de route 250 noir, 48","Road-250 Black, 48",Road-250,Vélo de route,Vélos,2443.35,1466.01,1554.9479
+377,BK-R89B-52,"Vélo de route 250 noir, 52","Road-250 Black, 52",Road-250,Vélo de route,Vélos,2181.5625,1308.9375,1320.6838
+378,BK-R89B-52,"Vélo de route 250 noir, 52","Road-250 Black, 52",Road-250,Vélo de route,Vélos,2443.35,1466.01,1554.9479
+379,BK-R89B-58,"Vélo de route 250 noir, 58","Road-250 Black, 58",Road-250,Vélo de route,Vélos,2181.5625,1308.9375,1320.6838
+380,BK-R89B-58,"Vélo de route 250 noir, 58","Road-250 Black, 58",Road-250,Vélo de route,Vélos,2443.35,1466.01,1554.9479
+381,BK-R64Y-38,"Vélo de route 550 -W - jaune, 38","Road-550-W Yellow, 38",Road-550-W,Vélo de route,Vélos,1000.4375,600.2625,605.6492
+382,BK-R64Y-38,"Vélo de route 550 -W - jaune, 38","Road-550-W Yellow, 38",Road-550-W,Vélo de route,Vélos,1120.49,672.294,713.0798
+383,BK-R64Y-40,"Vélo de route 550 -W - jaune, 40","Road-550-W Yellow, 40",Road-550-W,Vélo de route,Vélos,1000.4375,600.2625,605.6492
+384,BK-R64Y-40,"Vélo de route 550 -W - jaune, 40","Road-550-W Yellow, 40",Road-550-W,Vélo de route,Vélos,1120.49,672.294,713.0798
+385,BK-R64Y-42,"Vélo de route 550 -W - jaune, 42","Road-550-W Yellow, 42",Road-550-W,Vélo de route,Vélos,1000.4375,600.2625,605.6492
+386,BK-R64Y-42,"Vélo de route 550 -W - jaune, 42","Road-550-W Yellow, 42",Road-550-W,Vélo de route,Vélos,1120.49,672.294,713.0798
+387,BK-R64Y-44,"Vélo de route 550 -W - jaune, 44","Road-550-W Yellow, 44",Road-550-W,Vélo de route,Vélos,1000.4375,600.2625,605.6492
+388,BK-R64Y-44,"Vélo de route 550 -W - jaune, 44","Road-550-W Yellow, 44",Road-550-W,Vélo de route,Vélos,1120.49,672.294,713.0798
+389,BK-R64Y-48,"Vélo de route 550 -W - jaune, 48","Road-550-W Yellow, 48",Road-550-W,Vélo de route,Vélos,1000.4375,600.2625,605.6492
+390,BK-R64Y-48,"Vélo de route 550 -W - jaune, 48","Road-550-W Yellow, 48",Road-550-W,Vélo de route,Vélos,1120.49,672.294,713.0798
+391,FK-1639,Fourche LL,LL Fork,LL Fork,Fourche,Composants,148.22,88.932,65.8097
+393,FK-9939,Fourche HL,HL Fork,HL Fork,Fourche,Composants,229.49,137.694,101.8936
+394,HS-0296,Jeu de direction LL,LL Headset,LL Headset,Jeu de direction,Composants,34.2,20.52,15.1848
+395,HS-2451,Jeu de direction ML,ML Headset,ML Headset,Jeu de direction,Composants,102.29,61.374,45.4168
+396,HS-3479,Jeu de direction HL,HL Headset,HL Headset,Jeu de direction,Composants,124.73,74.838,55.3801
+397,HB-M243,LL Mountain Handlebars,LL Mountain Handlebars,LL Mountain Handlebars,Barre d'appui,Composants,40.4909,24.2945,17.978
+398,HB-M243,LL Mountain Handlebars,LL Mountain Handlebars,LL Mountain Handlebars,Barre d'appui,Composants,44.54,26.724,19.7758
+399,HB-M763,ML Mountain Handlebars,ML Mountain Handlebars,ML Mountain Handlebars,Barre d'appui,Composants,56.2909,33.7745,24.9932
+400,HB-M763,ML Mountain Handlebars,ML Mountain Handlebars,ML Mountain Handlebars,Barre d'appui,Composants,61.92,37.152,27.4925
+401,HB-M918,HL Mountain Handlebars,HL Mountain Handlebars,HL Mountain Handlebars,Barre d'appui,Composants,109.3364,65.6018,48.5453
+402,HB-M918,HL Mountain Handlebars,HL Mountain Handlebars,HL Mountain Handlebars,Barre d'appui,Composants,120.27,72.162,53.3999
+403,HB-R504,Poignées de vélo de route LL,LL Road Handlebars,LL Road Handlebars,Barre d'appui,Composants,40.4909,24.2945,17.978
+404,HB-R504,Poignées de vélo de route LL,LL Road Handlebars,LL Road Handlebars,Barre d'appui,Composants,44.54,26.724,19.7758
+407,HB-R956,Poignées de vélo de route HL,HL Road Handlebars,HL Road Handlebars,Barre d'appui,Composants,109.3364,65.6018,48.5453
+408,HB-R956,Poignées de vélo de route HL,HL Road Handlebars,HL Road Handlebars,Barre d'appui,Composants,120.27,72.162,53.3999
+409,FR-M63B-38,"ML Mountain Frame - Black, 38","ML Mountain Frame - Black, 38",ML Mountain Frame-W,Cadre de VTT,Composants,348.76,209.256,185.8193
+410,FW-M423,LL Mountain Front Wheel,LL Mountain Front Wheel,LL Mountain Front Wheel,Roue,Composants,60.745,36.447,26.9708
+411,FW-M762,ML Mountain Front Wheel,ML Mountain Front Wheel,ML Mountain Front Wheel,Roue,Composants,209.025,125.415,92.8071
+412,FW-M928,HL Mountain Front Wheel,HL Mountain Front Wheel,HL Mountain Front Wheel,Roue,Composants,300.215,180.129,133.2955
+414,FW-R762,Roue avant de vélo de route ML,ML Road Front Wheel,ML Road Front Wheel,Roue,Composants,248.385,149.031,110.2829
+415,FW-R820,Roue avant de vélo de route HL,HL Road Front Wheel,HL Road Front Wheel,Roue,Composants,330.06,198.036,146.5466
+417,FR-R72Y-38,"Cadre de route ML -W - jaune, 38","ML Road Frame-W - Yellow, 38",ML Road Frame-W,Cadre de vélo de route,Composants,540.7545,324.4527,300.1188
+418,FR-R72Y-38,"Cadre de route ML -W - jaune, 38","ML Road Frame-W - Yellow, 38",ML Road Frame-W,Cadre de vélo de route,Composants,594.83,356.898,360.9428
+419,RW-M423,LL Mountain Rear Wheel,LL Mountain Rear Wheel,LL Mountain Rear Wheel,Roue,Composants,87.745,52.647,38.9588
+420,RW-M762,ML Mountain Rear Wheel,ML Mountain Rear Wheel,ML Mountain Rear Wheel,Roue,Composants,236.025,141.615,104.7951
+421,RW-M928,HL Mountain Rear Wheel,HL Mountain Rear Wheel,HL Mountain Rear Wheel,Roue,Composants,327.215,196.329,145.2835
+422,RW-R623,Roue arrière de vélo de route LL,LL Road Rear Wheel,LL Road Rear Wheel,Roue,Composants,112.565,67.539,49.9789
+423,RW-R762,Roue arrière de vélo de route ML,ML Road Rear Wheel,ML Road Rear Wheel,Roue,Composants,275.385,165.231,122.2709
+424,RW-R820,Roue arrière de vélo de route HL,HL Road Rear Wheel,HL Road Rear Wheel,Roue,Composants,357.06,214.236,158.5346
+426,FR-M63B-40,"ML Mountain Frame - Black, 40","ML Mountain Frame - Black, 40",ML Mountain Frame,Cadre de VTT,Composants,348.76,209.256,185.8193
+427,FR-M63B-44,"ML Mountain Frame - Black, 44","ML Mountain Frame - Black, 44",ML Mountain Frame,Cadre de VTT,Composants,348.76,209.256,185.8193
+428,FR-M63B-48,"ML Mountain Frame - Black, 48","ML Mountain Frame - Black, 48",ML Mountain Frame,Cadre de VTT,Composants,348.76,209.256,185.8193
+429,FR-R72Y-40,"Cadre de route ML -W - jaune, 40","ML Road Frame-W - Yellow, 40",ML Road Frame-W,Cadre de vélo de route,Composants,540.7545,324.4527,300.1188
+430,FR-R72Y-40,"Cadre de route ML -W - jaune, 40","ML Road Frame-W - Yellow, 40",ML Road Frame-W,Cadre de vélo de route,Composants,594.83,356.898,360.9428
+433,FR-R72Y-44,"Cadre de route ML -W - jaune, 44","ML Road Frame-W - Yellow, 44",ML Road Frame-W,Cadre de vélo de route,Composants,540.7545,324.4527,300.1188
+434,FR-R72Y-44,"Cadre de route ML -W - jaune, 44","ML Road Frame-W - Yellow, 44",ML Road Frame-W,Cadre de vélo de route,Composants,594.83,356.898,360.9428
+435,FR-R72Y-48,"Cadre de route ML -W - jaune, 48","ML Road Frame-W - Yellow, 48",ML Road Frame-W,Cadre de vélo de route,Composants,540.7545,324.4527,300.1188
+436,FR-R72Y-48,"Cadre de route ML -W - jaune, 48","ML Road Frame-W - Yellow, 48",ML Road Frame-W,Cadre de vélo de route,Composants,594.83,356.898,360.9428
+439,FR-R92B-44,"Cadre de vélo de route HL - noir, 44","HL Road Frame - Black, 44",HL Road Frame,Cadre de vélo de route,Composants,1301.3636,780.8182,722.2568
+440,FR-R92B-44,"Cadre de vélo de route HL - noir, 44","HL Road Frame - Black, 44",HL Road Frame,Cadre de vélo de route,Composants,1431.5,858.9,868.6342
+441,FR-R92B-48,"Cadre de vélo de route HL - noir, 48","HL Road Frame - Black, 48",HL Road Frame,Cadre de vélo de route,Composants,1301.3636,780.8182,722.2568
+442,FR-R92B-48,"Cadre de vélo de route HL - noir, 48","HL Road Frame - Black, 48",HL Road Frame,Cadre de vélo de route,Composants,1431.5,858.9,868.6342
+445,SH-M897-S,"Cuissards de route pour hommes, taille S","Men's Sports Shorts, S",Men's Sports Shorts,Cuissards,Vêtements,59.99,35.994,24.7459
+447,LO-C100,Antivol câble,Cable Lock,Cable Lock,Antivol,Accessoires,25.0,15.0,10.3125
+448,PU-0452,Minipump,Minipump,Minipump,Pompe,Accessoires,19.99,11.994,8.2459
+453,SH-M897-M,"Cuissards de route pour hommes, taille M","Men's Sports Shorts, M",Men's Sports Shorts,Cuissards,Vêtements,59.99,35.994,24.7459
+454,SH-M897-L,"Cuissards de route pour hommes, taille L","Men's Sports Shorts, L",Men's Sports Shorts,Cuissards,Vêtements,59.99,35.994,24.7459
+456,TG-W091-S,"Collants pour femmes, taille S","Women's Tights, S",Women's Tights,Collants,Vêtements,74.99,44.994,30.9334
+457,TG-W091-M,"Collants pour femmes, taille M","Women's Tights, M",Women's Tights,Collants,Vêtements,74.99,44.994,30.9334
+458,TG-W091-L,"Collants pour femmes, taille L","Women's Tights, L",Women's Tights,Collants,Vêtements,74.99,44.994,30.9334
+459,SB-M891-S,"Men's Bib-Shorts, S","Men's Bib-Shorts, S",Men's Bib-Shorts,Cuissards avec bretelles,Vêtements,89.99,53.994,37.1209
+460,SB-M891-M,"Men's Bib-Shorts, M","Men's Bib-Shorts, M",Men's Bib-Shorts,Cuissards avec bretelles,Vêtements,89.99,53.994,37.1209
+461,SB-M891-L,"Men's Bib-Shorts, L","Men's Bib-Shorts, L",Men's Bib-Shorts,Cuissards avec bretelles,Vêtements,89.99,53.994,37.1209
+462,GL-H102-S,"Half-Finger Gloves, S","Half-Finger Gloves, S",Half-Finger Gloves,Gants,Vêtements,23.5481,14.1289,9.7136
+463,GL-H102-S,"Half-Finger Gloves, S","Half-Finger Gloves, S",Half-Finger Gloves,Gants,Vêtements,24.49,14.694,9.1593
+464,GL-H102-M,"Half-Finger Gloves, M","Half-Finger Gloves, M",Half-Finger Gloves,Gants,Vêtements,23.5481,14.1289,9.7136
+465,GL-H102-M,"Half-Finger Gloves, M","Half-Finger Gloves, M",Half-Finger Gloves,Gants,Vêtements,24.49,14.694,9.1593
+466,GL-H102-L,"Half-Finger Gloves, L","Half-Finger Gloves, L",Half-Finger Gloves,Gants,Vêtements,23.5481,14.1289,9.7136
+467,GL-H102-L,"Half-Finger Gloves, L","Half-Finger Gloves, L",Half-Finger Gloves,Gants,Vêtements,24.49,14.694,9.1593
+468,GL-F110-S,"Gants longs, taille S","Full-Finger Gloves, S",Full-Finger Gloves,Gants,Vêtements,37.99,22.794,15.6709
+469,GL-F110-M,"Gants longs, taille M","Full-Finger Gloves, M",Full-Finger Gloves,Gants,Vêtements,37.99,22.794,15.6709
+470,GL-F110-L,"Gants longs, taille L","Full-Finger Gloves, L",Full-Finger Gloves,Gants,Vêtements,37.99,22.794,15.6709
+471,VE-C304-S,"Veste classique, taille S","Classic Vest, S",Classic Vest,Veste,Vêtements,63.5,38.1,23.749
+472,VE-C304-M,"Veste classique, taille M","Classic Vest, M",Classic Vest,Veste,Vêtements,63.5,38.1,23.749
+473,VE-C304-L,"Veste classique, taille L","Classic Vest, L",Classic Vest,Veste,Vêtements,63.5,38.1,23.749
+474,SH-W890-S,"Women's Mountain Shorts, S","Women's Mountain Shorts, S",Women's Mountain Shorts,Cuissards,Vêtements,69.99,41.994,26.1763
+475,SH-W890-M,"Women's Mountain Shorts, M","Women's Mountain Shorts, M",Women's Mountain Shorts,Cuissards,Vêtements,69.99,41.994,26.1763
+476,SH-W890-L,"Women's Mountain Shorts, L","Women's Mountain Shorts, L",Women's Mountain Shorts,Cuissards,Vêtements,69.99,41.994,26.1763
+477,WB-H098,Water Bottle - 30 oz.,Water Bottle - 30 oz.,Water Bottle,Bidon et porte-bidon,Accessoires,4.99,2.994,1.8663
+478,BC-M005,Porte-bidon de VTT,Mountain Bottle Cage,Mountain Bottle Cage,Bidon et porte-bidon,Accessoires,9.99,5.994,3.7363
+479,BC-R205,Porte-bidon de vélo de route,Road Bottle Cage,Road Bottle Cage,Bidon et porte-bidon,Accessoires,8.99,5.394,3.3623
+480,PK-7098,Patch Kit/8 Patches,Patch Kit/8 Patches,Patch kit,Pneu et chambre à air,Accessoires,2.29,1.374,0.8565
+481,SO-R809-M,"Chaussettes de course, taille M","Racing Socks, M",Racing Socks,Chaussettes,Vêtements,8.99,5.394,3.3623
+482,SO-R809-L,"Chaussettes de course, taille L","Racing Socks, L",Racing Socks,Chaussettes,Vêtements,8.99,5.394,3.3623
+483,RA-H123,Hitch Rack - 4-Bike,Hitch Rack - 4-Bike,Hitch Rack - 4-Bike,Porte-vélo,Accessoires,120.0,72.0,44.88
+484,CL-9009,Entretien du vélo - dissolvant,Bike Wash - Dissolver,Bike Wash,Nettoyant,Accessoires,7.95,4.77,2.9733
+485,FE-6654,Jeu de garde-boue - VTT,Fender Set - Mountain,Fender Set - Mountain,Garde-boue,Accessoires,21.98,13.188,8.2205
+486,ST-1401,Range-vélo pour tous modèles,All-Purpose Bike Stand,All-Purpose Bike Stand,Range-vélo,Accessoires,159.0,95.4,59.466
+487,HY-1023-70,Hydration Pack - 70 oz.,Hydration Pack - 70 oz.,Hydration Pack,Sac d'hydratation,Accessoires,54.99,32.994,20.5663
+488,SJ-0194-S,"Maillot manches courtes classique, taille S","Short-Sleeve Classic Jersey, S",Short-Sleeve Classic Jersey,Maillot,Vêtements,53.99,32.394,41.5723
+489,SJ-0194-M,"Maillot manches courtes classique, taille M","Short-Sleeve Classic Jersey, M",Short-Sleeve Classic Jersey,Maillot,Vêtements,53.99,32.394,41.5723
+490,SJ-0194-L,"Maillot manches courtes classique, taille L","Short-Sleeve Classic Jersey, L",Short-Sleeve Classic Jersey,Maillot,Vêtements,53.99,32.394,41.5723
+491,SJ-0194-X,"Maillot manches courtes classique, taille XL","Short-Sleeve Classic Jersey, XL",Short-Sleeve Classic Jersey,Maillot,Vêtements,53.99,32.394,41.5723
+492,FR-T98Y-60,"Cadre de vélo de randonnée HL - jaune, 60","HL Touring Frame - Yellow, 60",HL Touring Frame,Cadre de vélo de randonnée,Composants,1003.91,602.346,601.7437
+493,FR-T67Y-62,"Cadre de vélo de randonnée LL - jaune, 62","LL Touring Frame - Yellow, 62",LL Touring Frame,Cadre de vélo de randonnée,Composants,333.42,200.052,199.8519
+494,FR-T98Y-46,"Cadre de vélo de randonnée HL - jaune, 46","HL Touring Frame - Yellow, 46",HL Touring Frame,Cadre de vélo de randonnée,Composants,1003.91,602.346,601.7437
+495,FR-T98Y-50,"Cadre de vélo de randonnée HL - jaune, 50","HL Touring Frame - Yellow, 50",HL Touring Frame,Cadre de vélo de randonnée,Composants,1003.91,602.346,601.7437
+496,FR-T98Y-54,"Cadre de vélo de randonnée HL - jaune, 54","HL Touring Frame - Yellow, 54",HL Touring Frame,Cadre de vélo de randonnée,Composants,1003.91,602.346,601.7437
+497,FR-T98U-46,"Cadre de vélo de randonnée HL - bleu, 46","HL Touring Frame - Blue, 46",HL Touring Frame,Cadre de vélo de randonnée,Composants,1003.91,602.346,601.7437
+498,FR-T98U-50,"Cadre de vélo de randonnée HL - bleu, 50","HL Touring Frame - Blue, 50",HL Touring Frame,Cadre de vélo de randonnée,Composants,1003.91,602.346,601.7437
+499,FR-T98U-54,"Cadre de vélo de randonnée HL - bleu, 54","HL Touring Frame - Blue, 54",HL Touring Frame,Cadre de vélo de randonnée,Composants,1003.91,602.346,601.7437
+500,FR-T98U-60,"Cadre de vélo de randonnée HL - bleu, 60","HL Touring Frame - Blue, 60",HL Touring Frame,Cadre de vélo de randonnée,Composants,1003.91,602.346,601.7437
+501,RD-2308,Dérailleur arrière,Rear Derailleur,Rear Derailleur,Dérailleur,Composants,121.46,72.876,53.9282
+502,FR-T67U-50,"Cadre de vélo de randonnée LL - bleu, 50","LL Touring Frame - Blue, 50",LL Touring Frame,Cadre de vélo de randonnée,Composants,333.42,200.052,199.8519
+503,FR-T67U-54,"Cadre de vélo de randonnée LL - bleu, 54","LL Touring Frame - Blue, 54",LL Touring Frame,Cadre de vélo de randonnée,Composants,333.42,200.052,199.8519
+504,FR-T67U-58,"Cadre de vélo de randonnée LL - bleu, 58","LL Touring Frame - Blue, 58",LL Touring Frame,Cadre de vélo de randonnée,Composants,333.42,200.052,199.8519
+505,FR-T67U-62,"Cadre de vélo de randonnée LL - bleu, 62","LL Touring Frame - Blue, 62",LL Touring Frame,Cadre de vélo de randonnée,Composants,333.42,200.052,199.8519
+506,FR-T67Y-44,"Cadre de vélo de randonnée LL - jaune, 44","LL Touring Frame - Yellow, 44",LL Touring Frame,Cadre de vélo de randonnée,Composants,333.42,200.052,199.8519
+507,FR-T67Y-50,"Cadre de vélo de randonnée LL - jaune, 50","LL Touring Frame - Yellow, 50",LL Touring Frame,Cadre de vélo de randonnée,Composants,333.42,200.052,199.8519
+509,FR-T67Y-58,"Cadre de vélo de randonnée LL - jaune, 58","LL Touring Frame - Yellow, 58",LL Touring Frame,Cadre de vélo de randonnée,Composants,333.42,200.052,199.8519
+510,FR-T67U-44,"Cadre de vélo de randonnée LL - bleu, 44","LL Touring Frame - Blue, 44",LL Touring Frame,Cadre de vélo de randonnée,Composants,333.42,200.052,199.8519
+511,FR-M63S-40,"ML Mountain Frame-W - Silver, 40","ML Mountain Frame-W - Silver, 40",ML Mountain Frame-W,Cadre de VTT,Composants,364.09,218.454,199.3757
+512,FR-M63S-42,"ML Mountain Frame-W - Silver, 42","ML Mountain Frame-W - Silver, 42",ML Mountain Frame-W,Cadre de VTT,Composants,364.09,218.454,199.3757
+513,FR-M63S-46,"ML Mountain Frame-W - Silver, 46","ML Mountain Frame-W - Silver, 46",ML Mountain Frame-W,Cadre de VTT,Composants,364.09,218.454,199.3757
+514,RB-9231,Freins arrière,Rear Brakes,Rear Brakes,Freins,Composants,106.5,63.9,47.286
+515,SE-M236,LL Mountain Seat/Saddle,LL Mountain Seat/Saddle,LL Mountain Seat/Saddle 2,Selle,Composants,27.12,16.272,12.0413
+516,SE-M798,ML Mountain Seat/Saddle,ML Mountain Seat/Saddle,ML Mountain Seat/Saddle 2,Selle,Composants,39.14,23.484,17.3782
+517,SE-M940,HL Mountain Seat/Saddle,HL Mountain Seat/Saddle,HL Mountain Seat/Saddle 2,Selle,Composants,52.64,31.584,23.3722
+518,SE-R581,Selle de vélo de route LL,LL Road Seat/Saddle,LL Road Seat/Saddle 1,Selle,Composants,27.12,16.272,12.0413
+520,SE-R995,Selle de vélo de route HL,HL Road Seat/Saddle,HL Road Seat/Saddle 2,Selle,Composants,52.64,31.584,23.3722
+521,SE-T312,Selle de vélo de randonnée LL,LL Touring Seat/Saddle,LL Touring Seat/Saddle,Selle,Composants,27.12,16.272,12.0413
+522,SE-T762,Selle de vélo de randonnée ML,ML Touring Seat/Saddle,ML Touring Seat/Saddle,Selle,Composants,39.14,23.484,17.3782
+523,SE-T924,Selle de vélo de randonnée HL,HL Touring Seat/Saddle,HL Touring Seat/Saddle,Selle,Composants,52.64,31.584,23.3722
+524,FR-M21S-42,"LL Mountain Frame - Silver, 42","LL Mountain Frame - Silver, 42",LL Mountain Frame,Cadre de VTT,Composants,264.05,158.43,144.5938
+525,FR-M21S-44,"LL Mountain Frame - Silver, 44","LL Mountain Frame - Silver, 44",LL Mountain Frame,Cadre de VTT,Composants,264.05,158.43,144.5938
+526,FR-M21S-48,"LL Mountain Frame - Silver, 48","LL Mountain Frame - Silver, 48",LL Mountain Frame,Cadre de VTT,Composants,264.05,158.43,144.5938
+527,FR-M21S-52,"LL Mountain Frame - Silver, 52","LL Mountain Frame - Silver, 52",LL Mountain Frame,Cadre de VTT,Composants,264.05,158.43,144.5938
+528,TT-M928,Chambre à air de VTT,Mountain Tire Tube,Mountain Tire Tube,Pneu et chambre à air,Accessoires,4.99,2.994,1.8663
+529,TT-R982,Chambre à air de vélo de route,Road Tire Tube,Road Tire Tube,Pneu et chambre à air,Accessoires,3.99,2.394,1.4923
+530,TT-T092,Chambre à air de vélo de randonnée,Touring Tire Tube,Touring Tire Tube,Pneu et chambre à air,Accessoires,4.99,2.994,1.8663
+531,FR-M21B-42,"LL Mountain Frame - Black, 42","LL Mountain Frame - Black, 42",LL Mountain Frame,Cadre de VTT,Composants,249.79,149.874,136.785
+532,FR-M21B-44,"LL Mountain Frame - Black, 44","LL Mountain Frame - Black, 44",LL Mountain Frame,Cadre de VTT,Composants,249.79,149.874,136.785
+533,FR-M21B-48,"LL Mountain Frame - Black, 48","LL Mountain Frame - Black, 48",LL Mountain Frame,Cadre de VTT,Composants,249.79,149.874,136.785
+534,FR-M21B-52,"LL Mountain Frame - Black, 52","LL Mountain Frame - Black, 52",LL Mountain Frame,Cadre de VTT,Composants,249.79,149.874,136.785
+535,TI-M267,Pneu de VTT LL,LL Mountain Tire,LL Mountain Tire,Pneu et chambre à air,Accessoires,24.99,14.994,9.3463
+536,TI-M602,Pneu de VTT ML,ML Mountain Tire,ML Mountain Tire,Pneu et chambre à air,Accessoires,29.99,17.994,11.2163
+537,TI-M823,Pneu de VTT HL,HL Mountain Tire,HL Mountain Tire,Pneu et chambre à air,Accessoires,35.0,21.0,13.09
+538,TI-R092,Pneu de vélo de route LL,LL Road Tire,LL Road Tire,Pneu et chambre à air,Accessoires,21.49,12.894,8.0373
+539,TI-R628,Pneu de vélo de route ML,ML Road Tire,ML Road Tire,Pneu et chambre à air,Accessoires,24.99,14.994,9.3463
+540,TI-R982,Pneu de vélo de route HL,HL Road Tire,HL Road Tire,Pneu et chambre à air,Accessoires,32.6,19.56,12.1924
+541,TI-T723,Pneu de vélo de randonnée,Touring Tire,Touring Tire,Pneu et chambre à air,Accessoires,28.99,17.394,10.8423
+542,PD-M282,Pédale de VTT LL,LL Mountain Pedal,LL Mountain Pedal,Pédale,Composants,40.49,24.294,17.9776
+543,PD-M340,Pédale de VTT ML,ML Mountain Pedal,ML Mountain Pedal,Pédale,Composants,62.09,37.254,27.568
+544,PD-M562,Pédale de VTT HL,HL Mountain Pedal,HL Mountain Pedal,Pédale,Composants,80.99,48.594,35.9596
+545,PD-R347,Pédale de vélo de route LL,LL Road Pedal,LL Road Pedal,Pédale,Composants,40.49,24.294,17.9776
+546,PD-R563,Pédale de vélo de route ML,ML Road Pedal,ML Road Pedal,Pédale,Composants,62.09,37.254,27.568
+547,PD-R853,Pédale de vélo de route HL,HL Road Pedal,HL Road Pedal,Pédale,Composants,80.99,48.594,35.9596
+548,PD-T852,Pédale de vélo de randonnée,Touring Pedal,Touring Pedal,Pédale,Composants,80.99,48.594,35.9596
+549,FR-M63S-38,"ML Mountain Frame-W - Silver, 38","ML Mountain Frame-W - Silver, 38",ML Mountain Frame-W,Cadre de VTT,Composants,364.09,218.454,199.3757
+550,FR-M21B-40,"LL Mountain Frame - Black, 40","LL Mountain Frame - Black, 40",LL Mountain Frame,Cadre de VTT,Composants,249.79,149.874,136.785
+551,FR-M21S-40,"LL Mountain Frame - Silver, 40","LL Mountain Frame - Silver, 40",LL Mountain Frame,Cadre de VTT,Composants,264.05,158.43,144.5938
+552,FD-2342,Dérailleur avant,Front Derailleur,Front Derailleur,Dérailleur,Composants,91.49,54.894,40.6216
+553,HB-T721,Poignées de vélo de randonnée LL,LL Touring Handlebars,LL Touring Handlebars,Barre d'appui,Composants,46.09,27.654,20.464
+554,HB-T928,Poignées de vélo de randonnée HL,HL Touring Handlebars,HL Touring Handlebars,Barre d'appui,Composants,91.57,54.942,40.6571
+555,FB-9873,Freins avant,Front Brakes,Front Brakes,Freins,Composants,106.5,63.9,47.286
+556,CS-4759,Pédalier LL,LL Crankset,LL Crankset,Pédalier,Composants,175.49,105.294,77.9176
+557,CS-6583,Pédalier ML,ML Crankset,ML Crankset,Pédalier,Composants,256.49,153.894,113.8816
+558,CS-9183,Pédalier HL,HL Crankset,HL Crankset,Pédalier,Composants,404.99,242.994,179.8156
+559,CH-0234,Chaîne,Chain,Chain,Chaîne,Composants,20.24,12.144,8.9866
+560,BK-T44U-60,"Vélo de randonnée 2000 bleu, 60","Touring-2000 Blue, 60",Touring-2000,Vélo de randonnée,Vélos,1214.85,728.91,755.1508
+561,BK-T79Y-46,"Vélo de randonnée 1000 jaune, 46","Touring-1000 Yellow, 46",Touring-1000,Vélo de randonnée,Vélos,2384.07,1430.442,1481.9379
+562,BK-T79Y-50,"Vélo de randonnée 1000 jaune, 50","Touring-1000 Yellow, 50",Touring-1000,Vélo de randonnée,Vélos,2384.07,1430.442,1481.9379
+563,BK-T79Y-54,"Vélo de randonnée 1000 jaune, 54","Touring-1000 Yellow, 54",Touring-1000,Vélo de randonnée,Vélos,2384.07,1430.442,1481.9379
+564,BK-T79Y-60,"Vélo de randonnée 1000 jaune, 60","Touring-1000 Yellow, 60",Touring-1000,Vélo de randonnée,Vélos,2384.07,1430.442,1481.9379
+565,BK-T18U-54,"Vélo de randonnée 3000 bleu, 54","Touring-3000 Blue, 54",Touring-3000,Vélo de randonnée,Vélos,742.35,445.41,461.4448
+566,BK-T18U-58,"Vélo de randonnée 3000 bleu, 58","Touring-3000 Blue, 58",Touring-3000,Vélo de randonnée,Vélos,742.35,445.41,461.4448
+567,BK-T18U-62,"Vélo de randonnée 3000 bleu, 62","Touring-3000 Blue, 62",Touring-3000,Vélo de randonnée,Vélos,742.35,445.41,461.4448
+568,BK-T18Y-44,"Vélo de randonnée 3000 jaune, 44","Touring-3000 Yellow, 44",Touring-3000,Vélo de randonnée,Vélos,742.35,445.41,461.4448
+569,BK-T18Y-50,"Vélo de randonnée 3000 jaune, 50","Touring-3000 Yellow, 50",Touring-3000,Vélo de randonnée,Vélos,742.35,445.41,461.4448
+570,BK-T18Y-54,"Vélo de randonnée 3000 jaune, 54","Touring-3000 Yellow, 54",Touring-3000,Vélo de randonnée,Vélos,742.35,445.41,461.4448
+571,BK-T18Y-58,"Vélo de randonnée 3000 jaune, 58","Touring-3000 Yellow, 58",Touring-3000,Vélo de randonnée,Vélos,742.35,445.41,461.4448
+572,BK-T18Y-62,"Vélo de randonnée 3000 jaune, 62","Touring-3000 Yellow, 62",Touring-3000,Vélo de randonnée,Vélos,742.35,445.41,461.4448
+573,BK-T79U-46,"Vélo de randonnée 1000 bleu, 46","Touring-1000 Blue, 46",Touring-1000,Vélo de randonnée,Vélos,2384.07,1430.442,1481.9379
+574,BK-T79U-50,"Vélo de randonnée 1000 bleu, 50","Touring-1000 Blue, 50",Touring-1000,Vélo de randonnée,Vélos,2384.07,1430.442,1481.9379
+575,BK-T79U-54,"Vélo de randonnée 1000 bleu, 54","Touring-1000 Blue, 54",Touring-1000,Vélo de randonnée,Vélos,2384.07,1430.442,1481.9379
+576,BK-T79U-60,"Vélo de randonnée 1000 bleu, 60","Touring-1000 Blue, 60",Touring-1000,Vélo de randonnée,Vélos,2384.07,1430.442,1481.9379
+577,BK-T44U-46,"Vélo de randonnée 2000 bleu, 46","Touring-2000 Blue, 46",Touring-2000,Vélo de randonnée,Vélos,1214.85,728.91,755.1508
+578,BK-T44U-50,"Vélo de randonnée 2000 bleu, 50","Touring-2000 Blue, 50",Touring-2000,Vélo de randonnée,Vélos,1214.85,728.91,755.1508
+579,BK-T44U-54,"Vélo de randonnée 2000 bleu, 54","Touring-2000 Blue, 54",Touring-2000,Vélo de randonnée,Vélos,1214.85,728.91,755.1508
+580,BK-R79Y-40,"Vélo de route 350 -W - jaune, 40","Road-350-W Yellow, 40",Road-350-W,Vélo de route,Vélos,1700.99,1020.594,1082.51
+581,BK-R79Y-42,"Vélo de route 350 -W - jaune, 42","Road-350-W Yellow, 42",Road-350-W,Vélo de route,Vélos,1700.99,1020.594,1082.51
+582,BK-R79Y-44,"Vélo de route 350 -W - jaune, 44","Road-350-W Yellow, 44",Road-350-W,Vélo de route,Vélos,1700.99,1020.594,1082.51
+583,BK-R79Y-48,"Vélo de route 350 -W - jaune, 48","Road-350-W Yellow, 48",Road-350-W,Vélo de route,Vélos,1700.99,1020.594,1082.51
+584,BK-R19B-58,"Vélo de route 750 noir, 58","Road-750 Black, 58",Road-750,Vélo de route,Vélos,539.99,323.994,343.6496
+585,BK-T18U-44,"Vélo de randonnée 3000 bleu, 44","Touring-3000 Blue, 44",Touring-3000,Vélo de randonnée,Vélos,742.35,445.41,461.4448
+586,BK-T18U-50,"Vélo de randonnée 3000 bleu, 50","Touring-3000 Blue, 50",Touring-3000,Vélo de randonnée,Vélos,742.35,445.41,461.4448
+587,BK-M38S-38,"VTT 400 -W argent, 38","Mountain-400-W Silver, 38",Mountain-400-W,VTT,Vélos,769.49,461.694,419.7784
+588,BK-M38S-40,"VTT 400 -W argent, 40","Mountain-400-W Silver, 40",Mountain-400-W,VTT,Vélos,769.49,461.694,419.7784
+589,BK-M38S-42,"VTT 400 -W argent, 42","Mountain-400-W Silver, 42",Mountain-400-W,VTT,Vélos,769.49,461.694,419.7784
+590,BK-M38S-46,"VTT 400 -W argent, 46","Mountain-400-W Silver, 46",Mountain-400-W,VTT,Vélos,769.49,461.694,419.7784
+591,BK-M18S-40,"VTT 500 argent, 40","Mountain-500 Silver, 40",Mountain-500,VTT,Vélos,564.99,338.994,308.2179
+592,BK-M18S-42,"VTT 500 argent, 42","Mountain-500 Silver, 42",Mountain-500,VTT,Vélos,564.99,338.994,308.2179
+593,BK-M18S-44,"VTT 500 argent, 44","Mountain-500 Silver, 44",Mountain-500,VTT,Vélos,564.99,338.994,308.2179
+594,BK-M18S-48,"VTT 500 argent, 48","Mountain-500 Silver, 48",Mountain-500,VTT,Vélos,564.99,338.994,308.2179
+595,BK-M18S-52,"VTT 500 argent, 52","Mountain-500 Silver, 52",Mountain-500,VTT,Vélos,564.99,338.994,308.2179
+596,BK-M18B-40,"VTT 500 noir, 40","Mountain-500 Black, 40",Mountain-500,VTT,Vélos,539.99,323.994,294.5797
+597,BK-M18B-42,"VTT 500 noir, 42","Mountain-500 Black, 42",Mountain-500,VTT,Vélos,539.99,323.994,294.5797
+598,BK-M18B-44,"VTT 500 noir, 44","Mountain-500 Black, 44",Mountain-500,VTT,Vélos,539.99,323.994,294.5797
+599,BK-M18B-48,"VTT 500 noir, 48","Mountain-500 Black, 48",Mountain-500,VTT,Vélos,539.99,323.994,294.5797
+600,BK-M18B-52,"VTT 500 noir, 52","Mountain-500 Black, 52",Mountain-500,VTT,Vélos,539.99,323.994,294.5797
+601,BB-7421,Axe de pédalier LL,LL Bottom Bracket,LL Bottom Bracket,Axe de pédalier,Composants,53.99,32.394,23.9716
+603,BB-9108,Axe de pédalier HL,HL Bottom Bracket,HL Bottom Bracket,Axe de pédalier,Composants,121.49,72.894,53.9416
+604,BK-R19B-44,"Vélo de route 750 noir, 44","Road-750 Black, 44",Road-750,Vélo de route,Vélos,539.99,323.994,343.6496
+605,BK-R19B-48,"Vélo de route 750 noir, 48","Road-750 Black, 48",Road-750,Vélo de route,Vélos,539.99,323.994,343.6496
+606,BK-R19B-52,"Vélo de route 750 noir, 52","Road-750 Black, 52",Road-750,Vélo de route,Vélos,539.99,323.994,343.6496
